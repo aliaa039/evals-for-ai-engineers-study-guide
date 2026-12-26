@@ -19,6 +19,10 @@
 
 ## 👋 What is this?
 
+<a href="https://oreil.ly/evals-for-ai-eng">
+  <img src="assets/book-cover.jpg" alt="Cover of the book Evals for AI Engineers by Shreya Shankar and Hamel Husain" width="190" align="right">
+</a>
+
 A free study companion for **[Evals for AI Engineers](https://oreil.ly/evals-for-ai-eng)** by **Shreya Shankar** and **Hamel Husain** (O'Reilly).
 
 Reading a technical book is easy. Remembering it a month later is hard. So each chapter here has its own folder that helps you **understand it, test yourself and try it**.
@@ -160,7 +164,7 @@ Please write in your own words, and do not add pages, figures or long passages f
 - **Publisher:** O'Reilly Media, first edition, October 2026
 - **Book page:** [oreil.ly/evals-for-ai-eng](https://oreil.ly/evals-for-ai-eng)
 
-This is an unofficial study guide. It is not affiliated with or endorsed by the authors or O'Reilly Media. The ideas belong to the authors; the explanations, examples and code here were written for this guide. The book itself is not included, so please support the authors by getting a legal copy.
+This is an unofficial study guide. It is not affiliated with or endorsed by the authors or O'Reilly Media. The ideas belong to the authors; the explanations, examples and code here were written for this guide. The book itself is not included, so please support the authors by getting a legal copy. The cover image belongs to O'Reilly Media and is shown only to identify the book.
 
 ---
 
