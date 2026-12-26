@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Evals for AI Engineers: a chapter-by-chapter study guide</title>
+  <desc id="d">The title beside a loop of three steps: Analyze, Measure, Improve.</desc>
+  <rect width="1200" height="340" rx="18" fill="#10302e"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f4efe3">
+    <text x="64" y="132" font-size="60" font-weight="700">Evals for AI Engineers</text>
+    <text x="64" y="184" font-size="30" fill="#f2b84b">A chapter-by-chapter study guide</text>
+  </g>
+  <g font-family="Verdana, 'Segoe UI', sans-serif" fill="#c9d8d2" font-size="19">
+    <text x="64" y="246">Read the chapter. Explain it. Try it. Remember it.</text>
+    <text x="64" y="278" font-size="15" fill="#93aea6">Unofficial companion to the book by Shreya Shankar and Hamel Husain</text>
+  </g>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#f2b84b"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#f2b84b" stroke-width="5" marker-end="url(#a)">
+    <path d="M1056 90 Q1094 124 1092 192" marker-end="url(#a)"/>
+    <path d="M1016 232 L954 232" marker-end="url(#a)"/>
+    <path d="M874 196 Q872 124 906 92" marker-end="url(#a)"/>
+  </g>
+  <g font-family="Verdana, 'Segoe UI', sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <g fill="#f4efe3">
+      <rect x="918" y="52" width="130" height="48" rx="24"/>
+      <rect x="1026" y="206" width="130" height="48" rx="24"/>
+      <rect x="810" y="206" width="130" height="48" rx="24"/>
+    </g>
+    <g fill="#10302e">
+      <text x="983" y="83">Analyze</text>
+      <text x="1091" y="237">Measure</text>
+      <text x="875" y="237">Improve</text>
+    </g>
+  </g>
+</svg>
